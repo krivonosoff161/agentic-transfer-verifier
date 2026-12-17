@@ -124,14 +124,20 @@ not install or activate the extension.
 
 The currently published coordinated public distributions are `agentic-transfer-verifier==0.2.1` and
 `agentic-transfer-verifier-harness-extension==1.0.1`. Build/install commands live in the
-extension document. Published Harness `v1.4.0` resolves this exact pair from PyPI:
+extension document. Published Harness `v1.4.0` first resolved this exact pair from
+PyPI; current Harness `1.14.2` retains the same passive `transfer` extra:
 
 ```bash
-python -m pip install "agentic-security-harness[transfer]==1.4.0"
+python -m pip install "agentic-security-harness[transfer]==1.14.2"
 ```
 
 This installs the packages only. Harness still requires explicit inspection, approval, and
 binding before the extension can run.
+See the [Harness companion guide](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/docs/companion-extensions.md),
+[operator lifecycle](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/docs/extension-operator-lifecycle.md),
+[companion manifest](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/schemas/companion-extensions.v1.manifest.json),
+and [package extras](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/pyproject.toml).
+The source-only 0.3.0 CLI candidate above is not supplied by this PyPI extra.
 
 ## Minimal Example
 
