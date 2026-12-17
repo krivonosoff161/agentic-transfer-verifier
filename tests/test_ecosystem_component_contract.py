@@ -113,6 +113,7 @@ def test_component_docs_link_the_current_ecosystem_without_promoting_authority()
 
 def test_install_docs_bind_public_packages_and_passive_extra() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    roadmap = (ROOT / "docs" / "component-roadmap.md").read_text(encoding="utf-8")
     extension = (ROOT / "docs" / "transfer-harness-extension.md").read_text(
         encoding="utf-8"
     )
@@ -121,6 +122,8 @@ def test_install_docs_bind_public_packages_and_passive_extra() -> None:
         normalized = " ".join(text.split())
         assert "Harness `v1.4.0`" in normalized
         assert "public distributions" in normalized
-    assert "agentic-security-harness[transfer]==1.4.0" in readme
+    assert "agentic-security-harness[transfer]==1.14.2" in readme
+    assert "source-only 0.3.0 CLI candidate" in readme
+    assert "current Harness `1.14.2`" in roadmap
     assert "agentic-transfer-verifier==0.2.1" in readme
     assert "automatically loaded" in readme

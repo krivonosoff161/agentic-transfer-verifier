@@ -19,8 +19,10 @@ still registers no Harness entry point. The extension is published, but is not
 automatically loaded, approved, signed, sandboxed, or enabled by installing the core package.
 
 The currently published coordinated distributions are `agentic-transfer-verifier==0.2.1` and
-`agentic-transfer-verifier-harness-extension==1.0.1`. Published Harness `v1.4.0` exposes
-them through the `transfer` extra. Clean PyPI installation is release evidence only;
+`agentic-transfer-verifier-harness-extension==1.0.1`. Published Harness `v1.4.0` first
+exposed them through the `transfer` extra; current Harness `1.14.2` retains the same
+pair in its [package extras](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/pyproject.toml).
+Clean PyPI installation is release evidence only;
 extension inspection, approval, and lifecycle binding remain explicit runtime gates.
 
 The local JSON CLI and report artifacts are an unpublished core 0.3.0 release candidate.
